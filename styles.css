@@ -1,0 +1,349 @@
+.study-review {
+  --study-accent: var(--interactive-accent);
+  --study-muted-border: var(--background-modifier-border);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+
+.study-review button {
+  cursor: pointer;
+}
+
+.study-review-toolbar,
+.study-review-course-bar,
+.study-review-session-size-bar,
+.study-review-mode-row,
+.study-review-rating-row,
+.study-review-meta-row,
+.study-review-question-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.study-review-course-bar label,
+.study-review-session-size-bar label {
+  font-weight: 600;
+}
+
+.study-review-course-select {
+  min-width: 220px;
+  max-width: 100%;
+}
+
+.study-review-size-input {
+  width: 88px;
+}
+
+.study-review-toolbar button,
+.study-review-mode-row button,
+.study-review-rating-row button,
+.study-review-focus-button,
+.study-review-question-nav button {
+  border-radius: 6px;
+}
+
+.study-review-main-actions {
+  margin-top: 2px;
+}
+
+.study-review-primary-button {
+  font-weight: 600;
+}
+
+.study-review-section {
+  display: grid;
+  gap: 8px;
+}
+
+.study-review-section h2 {
+  margin: 0;
+  font-size: 1.1em;
+}
+
+.study-review-focus-button.is-active {
+  border-color: var(--text-accent);
+  color: var(--text-accent);
+  font-weight: 600;
+}
+
+.study-review-subtle-button {
+  color: var(--text-muted);
+  background: transparent;
+  border-color: transparent;
+  opacity: 0.68;
+  font-size: 0.9em;
+}
+
+.study-review-subtle-button:hover,
+.study-review-subtle-button:focus {
+  opacity: 1;
+  border-color: var(--study-muted-border);
+}
+
+.study-review-card,
+.study-review-panel {
+  border: 1px solid var(--study-muted-border);
+  border-radius: 8px;
+  padding: 14px;
+  background: var(--background-primary);
+}
+
+.study-review-card h2,
+.study-review-panel h2 {
+  margin-top: 0;
+}
+
+.study-review-question {
+  font-size: 1.15em;
+  line-height: 1.55;
+  margin: 8px 0 12px;
+}
+
+.study-review-answer-box {
+  width: 100%;
+  min-height: 128px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.study-review-answer-box-compact {
+  min-height: 72px;
+}
+
+.study-review-options {
+  display: grid;
+  gap: 8px;
+}
+
+.study-review-option {
+  display: grid;
+  grid-template-columns: 20px 28px minmax(0, 1fr);
+  gap: 8px;
+  align-items: start;
+  border: 1px solid var(--study-muted-border);
+  border-radius: 6px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.study-review-option:has(input:checked) {
+  border-color: var(--study-accent);
+  background: var(--background-secondary);
+}
+
+.study-review-option input {
+  margin-top: 3px;
+}
+
+.study-review-option-key {
+  font-weight: 700;
+}
+
+.study-review-option-text {
+  min-width: 0;
+  line-height: 1.5;
+}
+
+.study-review-answer {
+  border-left: 3px solid var(--study-accent);
+  padding: 8px 12px;
+  background: var(--background-secondary);
+  margin-top: 12px;
+}
+
+.study-review-concepts {
+  margin-top: 12px;
+}
+
+.study-review-policy {
+  color: var(--text-muted);
+  font-size: 0.92em;
+}
+
+.study-review-policy-strong {
+  color: var(--text-accent);
+  font-weight: 600;
+}
+
+.study-review-warning {
+  color: var(--text-warning);
+  border-left: 3px solid var(--text-warning);
+  padding-left: 8px;
+  margin: 8px 0;
+}
+
+.study-review-correction {
+  color: var(--text-accent);
+  border-left: 3px solid var(--text-accent);
+  padding-left: 8px;
+  margin: 8px 0;
+}
+
+.study-review-correct-options {
+  font-weight: 600;
+}
+
+.study-review-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.study-review-stat {
+  border: 1px solid var(--study-muted-border);
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--background-secondary);
+}
+
+.study-review-stat strong {
+  display: block;
+  font-size: 1.4em;
+}
+
+.study-review-progress-panel {
+  display: grid;
+  gap: 10px;
+}
+
+.study-review-progress-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.study-review-progress-meter {
+  width: 100%;
+}
+
+.study-review-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.study-review-type-list {
+  columns: 2 180px;
+}
+
+.study-review-verification-list {
+  display: grid;
+  gap: 8px;
+}
+
+.study-review-verification-row {
+  display: grid;
+  grid-template-columns: minmax(120px, 180px) minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid var(--study-muted-border);
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--background-primary);
+}
+
+.study-review-verification-type {
+  color: var(--text-muted);
+  font-size: 0.92em;
+}
+
+.study-review-verification-prompt {
+  min-width: 0;
+  line-height: 1.45;
+}
+
+.study-review-audit-meta {
+  display: grid;
+  gap: 4px;
+  color: var(--text-muted);
+  font-size: 0.92em;
+  margin: 8px 0 12px;
+}
+
+.study-review-audit-meta p {
+  margin: 0;
+}
+
+.study-review-audit-options {
+  margin-top: 0;
+}
+
+.study-review-question-position {
+  color: var(--text-muted);
+  min-width: 56px;
+  text-align: center;
+}
+
+.study-review-question-map {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(36px, 44px));
+  justify-content: start;
+  gap: 6px;
+  border: 1px solid var(--study-muted-border);
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--background-secondary);
+}
+
+.study-review-map-item {
+  min-height: 32px;
+  border-radius: 6px;
+  color: var(--text-muted);
+}
+
+.study-review-map-item.has-answer {
+  color: var(--text-normal);
+  border-color: var(--study-muted-border);
+}
+
+.study-review-map-item.has-seen-answer {
+  color: var(--text-accent);
+}
+
+.study-review-map-item.is-current {
+  color: var(--text-on-accent);
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  font-weight: 700;
+}
+
+.study-review-inline-correction {
+  border: 1px dashed var(--study-muted-border);
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--background-secondary);
+  display: grid;
+  gap: 10px;
+}
+
+.study-review-inline-correction-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.study-review-inline-correction-header span {
+  color: var(--text-muted);
+  font-size: 0.9em;
+}
+
+.study-review-inline-correction-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 720px) {
+  .study-review-verification-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.study-review-empty {
+  color: var(--text-muted);
+}

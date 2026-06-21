@@ -1,0 +1,11 @@
+{
+  "name": "study-review",
+  "version": "0.1.0",
+  "private": false,
+  "scripts": {
+    "build": "npm run check",
+    "test": "node --test test/*.test.js",
+    "check": "node --check main.js && node --check src/core.js",
+    "verify-bank": "node scripts/verify-question-bank.js"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "study-review",
+  "name": "刷题",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "A local Markdown quiz and spaced review plugin.",
+  "author": "drumbeatl19",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
